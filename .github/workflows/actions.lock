@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/ci.yml':
         - 'actions/cache@v3.5.0'
         - 'actions/checkout@v4.3.1'
-        - 'haskell-actions/setup@v2.10.3'
+        - 'haskell-actions/setup@v2.13.1'
 dependencies:
     'actions/cache@v3.5.0':
         ref: 'v3.5.0'
@@ -18,8 +18,8 @@ dependencies:
         commit: 'sha1-34e114876b0b11c390a56381ad16ebd13914f8d5'
         owner_id: 44036562
         repo_id: 197814629
-    'haskell-actions/setup@v2.10.3':
-        ref: 'v2.10.3'
-        commit: 'sha1-f9150cb1d140e9a9271700670baa38991e6fa25c'
+    'haskell-actions/setup@v2.13.1':
+        ref: 'v2.13.1'
+        commit: 'sha1-9f3ac506801e8cf9661c4418b85eac599d33e426'
         owner_id: 75048950
         repo_id: 623796603
